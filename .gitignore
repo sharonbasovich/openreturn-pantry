@@ -1,6 +1,0 @@
-node_modules/
-dist/
-.openai/
-.DS_Store
-*.zip
-*.tar.gz
